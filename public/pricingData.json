@@ -1,0 +1,48 @@
+[
+  {
+    "planId": "PLAN-BASIC",
+    "planName": "Basic Plan",
+    "price": 999,
+    "currency": "BDT",
+    "duration": "1 Month",
+    "features": ["Single User Access", "Standard Support", "Limited Features"],
+    "facilities": {
+      "storage": "2GB",
+      "devices": 1,
+      "supportTime": "Business Hours",
+      "ads": true
+    }
+  },
+  {
+    "planId": "PLAN-FAMILY",
+    "planName": "Family Plan",
+    "price": 2499,
+    "currency": "BDT",
+    "duration": "1 Month",
+    "features": ["Up to 5 Users", "Parental Control", "Shared Access"],
+    "facilities": {
+      "storage": "10GB",
+      "devices": 5,
+      "supportTime": "Extended Hours",
+      "ads": false
+    }
+  },
+  {
+    "planId": "PLAN-PREMIUM",
+    "planName": "Premium Plan",
+    "price": 4999,
+    "currency": "BDT",
+    "duration": "1 Month",
+    "features": [
+      "Unlimited Users",
+      "Advanced Security",
+      "All Premium Features"
+    ],
+    "facilities": {
+      "storage": "Unlimited",
+      "devices": "Unlimited",
+      "supportTime": "24/7 Priority Support",
+      "ads": false
+    }
+  }
+]
